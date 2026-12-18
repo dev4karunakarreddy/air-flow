@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+/titanic-output/
+
+# Airflow logs
+/logs/
+*.log
+
+# Generated Airflow configuration contains local signing secrets
+/config/airflow.cfg
